@@ -43,7 +43,7 @@ sudo apt install ros-noetic-turtlebot3 ros-noetic-turtlebot3-simulations ros-noe
   ros-noetic-amcl ros-noetic-map-server ros-noetic-move-base ros-noetic-dwa-local-planner \
   ros-noetic-rqt-graph python3-matplotlib
 mkdir -p ~/eas_ws/src && cd ~/eas_ws/src
-git clone <URL-repo-ini> eas_5022241066
+git clone https://github.com/Ademas28/eas_5022241066.git
 cd ~/eas_ws && catkin_make && source devel/setup.bash
 echo 'export TURTLEBOT3_MODEL=burger' >> ~/.bashrc
 ```
