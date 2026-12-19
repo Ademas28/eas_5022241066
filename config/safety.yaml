@@ -1,0 +1,6 @@
+warning_distance: 0.35      # [m] rintangan < 0.35 m -> WARNING
+danger_distance: 0.20       # [m] rintangan < 0.20 m -> DANGER
+stop_distance: 0.15         # [m] tahan gerak maju bila sektor depan < 0.15 m
+front_half_angle_deg: 25.0  # lebar setengah sektor depan
+enable_cmd_gate: true
+cmd_timeout: 0.5            # [s] watchdog cmd_vel

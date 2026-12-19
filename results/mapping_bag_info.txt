@@ -1,0 +1,19 @@
+path:        bags/mapping.bag
+version:     2.0
+duration:    10:14s (614s)
+start:       Jan 01 1970 07:00:22.50 (22.50)
+end:         Jan 01 1970 07:10:37.08 (637.08)
+size:        115.1 MB
+messages:    77763
+compression: none [143/143 chunks]
+types:       geometry_msgs/Twist    [9f195f881246fdfa2798d1d3eebca84a]
+             nav_msgs/OccupancyGrid [3381f2d731d4076ec5c71b0759edbe4e]
+             nav_msgs/Odometry      [cd5e73d190d741a2f92e81eda573aca7]
+             sensor_msgs/LaserScan  [90c7ef2dc6895d81024acba2ac42f369]
+             tf2_msgs/TFMessage     [94810edda583a504dfda3829e70d7eec]
+topics:      /cmd_vel      6793 msgs    : geometry_msgs/Twist   
+             /map           471 msgs    : nav_msgs/OccupancyGrid
+             /odom        18438 msgs    : nav_msgs/Odometry     
+             /scan         3071 msgs    : sensor_msgs/LaserScan 
+             /tf          48989 msgs    : tf2_msgs/TFMessage     (3 connections)
+             /tf_static       1 msg     : tf2_msgs/TFMessage

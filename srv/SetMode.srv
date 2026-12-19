@@ -1,0 +1,6 @@
+# Mengubah mode misi: PAUSE, RESUME, ABORT, HOME (langsung pulang)
+string mode
+---
+bool success
+string message
+string current_state

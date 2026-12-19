@@ -1,0 +1,6 @@
+# rosbag terlalu besar untuk GitHub -> unggah ke cloud (Google Drive/OneDrive) dan cantumkan tautannya
+bags/*.bag
+bags/*.active
+results/*/trajectory.csv
+__pycache__/
+*.pyc

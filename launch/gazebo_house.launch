@@ -1,0 +1,24 @@
+<launch>
+  <!-- Simulasi Gazebo dunia turtlebot3_house (dijalankan terpisah dari sistem navigasi) -->
+  <arg name="gui" default="true"/>
+  <arg name="x_pos" default="-3.0"/>
+  <arg name="y_pos" default="1.0"/>
+  <!-- world = odometri bawaan Gazebo (pose sebenarnya, tanpa drift); encoder = odometri dari putaran roda (ada drift) -->
+  <arg name="odom_source" default="world"/>
+  <!-- follow_cam:=true -> kamera GUI Gazebo mengikuti robot dari atas (untuk video demo) -->
+  <arg name="follow_cam" default="false"/>
+  <arg name="world_file" value="$(find eas_5022241066)/worlds/turtlebot3_house_follow.world" if="$(arg follow_cam)"/>
+  <arg name="world_file" value="$(find eas_5022241066)/worlds/turtlebot3_house.world" unless="$(arg follow_cam)"/>
+  <env name="TURTLEBOT3_MODEL" value="burger"/>
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(arg world_file)"/>
+    <arg name="paused" value="false"/>
+    <arg name="use_sim_time" value="true"/>
+    <arg name="gui" value="$(arg gui)"/>
+    <arg name="headless" value="false"/>
+    <arg name="debug" value="false"/>
+  </include>
+  <param name="robot_description" command="$(find xacro)/xacro $(find eas_5022241066)/urdf/turtlebot3_burger_odom.urdf.xacro odom_source:=$(arg odom_source)" />
+  <node name="spawn_urdf" pkg="gazebo_ros" type="spawn_model"
+        args="-urdf -model turtlebot3 -x $(arg x_pos) -y $(arg y_pos) -z 0.0 -param robot_description" />
+</launch>

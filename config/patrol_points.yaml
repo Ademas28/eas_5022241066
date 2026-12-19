@@ -1,0 +1,16 @@
+# Titik patroli (frame map). Frame map hasil gmapping berimpit dengan frame
+# dunia Gazebo karena pemetaan dimulai dari pose spawn robot (-3.0, 1.0, 0).
+# Ganti/tambah titik di sini TANPA mengubah kode, atau kirim lewat service /start_patrol.
+frame_id: map
+return_home: true
+home: {x: -3.0, y: 1.0, theta: 0.0, room: ruang_tamu}
+goal_timeout: 150.0
+max_retries: 1
+dwell_time: 2.0
+start_delay: 8.0
+patrol_points:
+  - {name: P1, room: kamar_kiri_atas,  x: -6.30, y:  3.60, theta:  1.5708}
+  - {name: P2, room: kamar_kiri_bawah, x: -6.20, y: -2.50, theta: -1.5708}
+  - {name: P3, room: kamar_kanan_bawah, x:  6.10, y: -3.20, theta: -1.5708}
+  - {name: P4, room: ruang_kanan,      x:  4.80, y:  2.60, theta:  0.0}
+  - {name: P5, room: ruang_tengah,     x:  1.10, y:  3.40, theta:  3.1416}

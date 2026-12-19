@@ -1,0 +1,26 @@
+# Rute eksplorasi untuk tahap pemetaan (frame map = frame awal odometri;
+# robot di-spawn di (-3.0, 1.0) dunia turtlebot3_house).
+# spin: true -> robot memutar 4 arah di titik tersebut agar lidar menyapu ruangan.
+goal_timeout: 120.0
+start_delay: 3.0
+route:
+  - {name: ruang_tamu_A,      x: -1.5, y:  3.8, theta:  0.0,   spin: true}
+  - {name: ruang_tamu_B,      x: -4.0, y:  3.2, theta:  3.14}
+  - {name: kamar_kiri_atas,   x: -6.2, y:  3.5, theta:  1.57,  spin: true}
+  - {name: pintu_kiri_utara,  x: -6.3, y:  1.7, theta: -1.57}
+  - {name: pintu_kiri_selatan,x: -6.3, y: -0.2, theta: -1.57}
+  - {name: kamar_kiri_bawah,  x: -6.3, y: -2.3, theta: -1.57,  spin: true}
+  - {name: kembali_kiri,      x: -6.3, y:  1.8, theta:  1.57}
+  - {name: ruang_tamu_C,      x: -4.0, y:  0.6, theta:  0.0}
+  - {name: koridor,           x:  1.2, y:  0.4, theta:  0.0}
+  - {name: pintu_kanan,       x:  3.2, y:  0.4, theta:  0.0}
+  - {name: ruang_kanan,       x:  4.5, y:  2.5, theta:  0.0,   spin: true}
+  - {name: pintu_tengah,      x:  3.2, y:  3.1, theta:  3.14}
+  - {name: ruang_tengah,      x:  1.2, y:  3.3, theta:  3.14,  spin: true}
+  - {name: keluar_tengah,     x:  3.5, y:  3.1, theta:  0.0}
+  - {name: pintu_kanan_bawah, x:  6.2, y:  0.6, theta: -1.57}
+  - {name: masuk_kanan_bawah, x:  6.2, y: -1.2, theta: -1.57}
+  - {name: kamar_kanan_bawah, x:  6.2, y: -3.8, theta: -1.57,  spin: true}
+  - {name: kembali_kanan,     x:  6.2, y:  0.8, theta:  1.57}
+  - {name: koridor_balik,     x:  3.2, y:  0.4, theta:  3.14}
+  - {name: home,              x: -3.0, y:  1.0, theta:  0.0}

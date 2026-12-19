@@ -1,0 +1,15 @@
+# Penyesuaian parameter navigasi turtlebot3 untuk lorong/pintu turtlebot3_house
+global_costmap:
+  inflation_radius: 0.45
+  cost_scaling_factor: 5.0
+local_costmap:
+  inflation_radius: 0.45
+  cost_scaling_factor: 5.0
+DWAPlannerROS:
+  xy_goal_tolerance: 0.15
+  yaw_goal_tolerance: 0.30
+  min_vel_x: -0.05
+NavfnROS:
+  allow_unknown: true
+recovery_behavior_enabled: true
+clearing_rotation_allowed: true

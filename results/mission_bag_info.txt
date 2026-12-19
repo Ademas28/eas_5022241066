@@ -1,0 +1,30 @@
+path:        bags/mission.bag
+version:     2.0
+duration:    8:02s (482s)
+start:       Jan 01 1970 07:00:35.05 (35.05)
+end:         Jan 01 1970 07:08:37.95 (517.95)
+size:        285.5 MB
+messages:    544362
+compression: none [370/370 chunks]
+types:       eas_5022241066/ObstacleStatus           [39dc6debf66ab20902ce63f39af0f11f]
+             eas_5022241066/PatrolStatus             [8a9bcaf6922d1808d1c647a09dd7faa4]
+             gazebo_msgs/ModelStates                 [48c080191eb15c41858319b4d8a609c2]
+             geometry_msgs/PoseArray                 [916c28c5764443f268b296bb671b9d97]
+             geometry_msgs/PoseWithCovarianceStamped [953b798c0f514ff060a53a3498ce6246]
+             geometry_msgs/Twist                     [9f195f881246fdfa2798d1d3eebca84a]
+             nav_msgs/Odometry                       [cd5e73d190d741a2f92e81eda573aca7]
+             nav_msgs/Path                           [6227e2b7e9cce15051f669a5e197bbf7]
+             sensor_msgs/LaserScan                   [90c7ef2dc6895d81024acba2ac42f369]
+             tf2_msgs/TFMessage                      [94810edda583a504dfda3829e70d7eec]
+topics:      /amcl_pose                    350 msgs    : geometry_msgs/PoseWithCovarianceStamped
+             /cmd_vel                     3224 msgs    : geometry_msgs/Twist                    
+             /cmd_vel_nav                 3218 msgs    : geometry_msgs/Twist                    
+             /gazebo/model_states       483000 msgs    : gazebo_msgs/ModelStates                
+             /mission/status               471 msgs    : eas_5022241066/PatrolStatus            
+             /move_base/NavfnROS/plan     3074 msgs    : nav_msgs/Path                          
+             /obstacle_status             2408 msgs    : eas_5022241066/ObstacleStatus          
+             /odom                       14486 msgs    : nav_msgs/Odometry                      
+             /particlecloud                350 msgs    : geometry_msgs/PoseArray                
+             /scan                        2412 msgs    : sensor_msgs/LaserScan                  
+             /tf                         31368 msgs    : tf2_msgs/TFMessage                      (3 connections)
+             /tf_static                      1 msg     : tf2_msgs/TFMessage

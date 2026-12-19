@@ -1,0 +1,6 @@
+amcl_samples: 351
+distance_travelled_m: 55.146
+max_cmd_linear_mps: 0.22
+mean_cmd_linear_mps: 0.184
+min_obstacle_distance_m: 0.254
+mission_state: FINISHED
