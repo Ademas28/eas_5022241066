@@ -6,6 +6,12 @@ TurtleBot3 Burger berpatroli otonom di dunia Gazebo `turtlebot3_house`: membangu
 melokalisasi diri (AMCL), mengunjungi 5 titik patroli di 5 ruangan berbeda melalui `move_base`, lalu
 kembali ke titik awal tanpa teleop.
 
+## Tautan
+
+- Video demo (YouTube): https://youtu.be/C6MUXUhmfkQ
+- Rosbag `mapping.bag`, `mission.bag`, `mission_encoder.bag` (Google Drive):
+  https://drive.google.com/drive/folders/1ERoSnFP0HRXYgKgDAFBg3DKiFJ81nSAT
+
 ## Struktur package
 
 ```
